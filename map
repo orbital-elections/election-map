@@ -1,0 +1,3 @@
+<script src="https://simplemaps.com/static/lib/simplemaps/mapdata/products/us/mapdata.js"></script> 
+<script src="https://simplemaps.com/static/lib/simplemaps/trials/maps/usmap.js"></script> 
+<div id="map"></div>
